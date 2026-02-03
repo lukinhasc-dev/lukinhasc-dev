@@ -1,10 +1,10 @@
 <h1 align="center"> Olá, eu sou o Lucas — mas pode me chamar de Lukinhas! 👋</h1>
 
 <p align="justify">
-  🎓 Estudante de Análise e Desenvolvimento de Sistemas (3º semestre) pela UniFECAF. <br>
-  💻 Apaixonado por desenvolvimento web, boas práticas de programação e soluções criativas que gerem impacto real. <br>
-  🚀 Em busca da minha primeira oportunidade na área de Tecnologia da Informação para aplicar e expandir meus conhecimentos na prática. <br>
-  🎯 Meu objetivo a longo prazo é me tornar um Engenheiro de Software Full Stack, sempre evoluindo tecnicamente e profissionalmente.
+  🎓 Estudante de Análise e Desenvolvimento de Sistemas (5º semestre) pela UniFECAF. <br>
+  💻 Apaixonado por desenvolvimento web com foco em back-end, boas práticas de programação e soluções criativas que gerem impacto real. <br>
+  🚀 Atualmente trabalhando como Analista de Desenvolvimento Júnior<br>
+  🎯 Meu objetivo a longo prazo é me tornar um Engenheiro de Software, sempre evoluindo tecnicamente e profissionalmente.
 </p>
 
 ---
@@ -13,21 +13,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="IntelliJ"/>
 </p>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukinhasc-dev&layout=compact&langs_count=8&theme=tokyonight" height="170em"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=lukinhasc-dev&show_icons=true&theme=tokyonight&count_private=true" height="170em"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=lukinhasc-dev&theme=tokyonight" height="170em"/>
-</div>
-
 
 ---
 <h2 align="center"> Vamos nos conectar! 🤝 </h1>
