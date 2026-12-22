@@ -6,6 +6,15 @@ Olá! Sou o Lucas, mas pode me chamar de Lukinhas. Sou formado em **Análise e D
 
 Sou apaixonado por tecnologia desde pequeno e gosto de transformar problemas reais em soluções através do desenvolvimento de sistemas. Trabalho principalmente com **Node.js, Express e React**, atuando como Full Stack, e atualmente estou aprofundando meus conhecimentos em **Java e desenvolvimento Back-end**.
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-silva-53281b254/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:contato.lucas.silva.2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
 ---
 
 ### ⚙️ Technologies & Tools
@@ -15,14 +24,3 @@ Sou apaixonado por tecnologia desde pequeno e gosto de transformar problemas rea
 </p>
 
 ---
-
-### 🌐 Contact
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lucas-silva-53281b254/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:contato.lucas.silva.2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
