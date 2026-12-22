@@ -1,10 +1,9 @@
 <h1 align="center"> Olá, eu sou o Lucas — mas pode me chamar de Lukinhas! 👋</h1>
 
 <p align="justify">
-  🎓 Estudante de Análise e Desenvolvimento de Sistemas (5º semestre) pela UniFECAF. <br>
+  🎓 Análise e Desenvolvimento de Sistemas. <br>
   💻 Apaixonado por desenvolvimento web com foco em back-end, boas práticas de programação e soluções criativas que gerem impacto real. <br>
-  🚀 Atualmente trabalhando como Analista de Desenvolvimento Júnior<br>
-  🎯 Meu objetivo a longo prazo é me tornar um Engenheiro de Software, sempre evoluindo tecnicamente e profissionalmente.
+  🚀 Atualmente trabalhando como Analista de Suporte e Desenvolvimento<br>
 </p>
 
 ---
