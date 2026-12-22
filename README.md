@@ -23,12 +23,6 @@
 </p>
 
 ---
-<h2 align="center"> Vamos nos conectar! 🤝 </h1>
-
-<p align="justify">
-  Estou sempre aberto a diálogos construtivos — seja para compartilhar conhecimentos, trocar experiências, discutir ideias, ou colaborar em projetos desafiadores.
-  Acredito que a troca de experiências é essencial para o crescimento na área de tecnologia, então sinta-se à vontade para entrar em contato comigo!
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-silva-53281b254/" target="_blank">
